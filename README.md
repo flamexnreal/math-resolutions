@@ -4,7 +4,9 @@ Mathematical proofs and explicit counterexamples in graph theory and algebraic c
 
 Curated by [@flamexnreal](https://x.com/flamexnreal) and GPT-6.2 Astra.
 
-[Results](#results) · [Quick run](#quick-run) · [Verification](VERIFICATION.md) · [Layout](#layout)
+**At a glance: 6 resolutions · 2 proofs · 4 counterexamples**
+
+[Results](#results) · [Quick run](#quick-run) · [Verification](VERIFICATION.md) · [Layout](#layout) · [How to cite](#how-to-cite)
 
 ## Results
 
